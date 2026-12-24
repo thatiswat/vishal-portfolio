@@ -3,73 +3,108 @@ const projects = [
   {
     number: "01",
     name: "Nativee",
-    category: "AI PRODUCT · PRODUCT DEVELOPMENT",
+    type: "AI PRODUCT",
+    subtitle: "Multilingual AI communication platform",
     description:
-      "A multilingual AI communication platform designed around different communication needs, with voice-first interactions across web and mobile.",
-    role: "Product workflows, user testing and technical execution",
-    tags: ["AI Product", "User Research", "Mobile", "Edge Device"],
+      "A communication platform built around different interaction needs, combining speech recognition, translation and synthesis across web and mobile.",
+    contribution:
+      "Product workflows · User testing · Technical execution",
+    tags: ["AI", "User Research", "Mobile", "Edge Computing"],
     link: "https://www.nativee.in",
-    label: "Visit product",
   },
   {
     number: "02",
     name: "QuantPay",
-    category: "SAAS · BUSINESS MANAGEMENT",
+    type: "SAAS PLATFORM",
+    subtitle: "Integrated business management",
     description:
-      "An integrated business management platform bringing customer management, billing, inventory, payments and reporting into one system.",
-    role: "Business workflows, requirements and platform development",
-    tags: ["SaaS", "Business Analysis", "Workflows", "SQL"],
+      "A unified business platform connecting customer management, billing, invoicing, inventory, payments and reporting.",
+    contribution:
+      "Business analysis · Workflow design · Platform development",
+    tags: ["SaaS", "Business Analysis", "SQL", "Workflows"],
     link: "https://www.quantpay.in",
-    label: "Visit product",
   },
   {
     number: "03",
     name: "Harvest OS",
-    category: "BUSINESS OPERATIONS · RESTAURANT TECH",
+    type: "BUSINESS OPERATIONS",
+    subtitle: "Restaurant operations platform",
     description:
-      "A restaurant operations platform structured around POS, inventory, supplier and staff management workflows.",
-    role: "Requirements analysis and workflow development",
-    tags: ["Product Design", "Operations", "PostgreSQL"],
+      "A restaurant management platform structured around POS, inventory, supplier and staff management workflows.",
+    contribution:
+      "Requirements analysis · Process design · Development",
+    tags: ["Operations", "Product Design", "PostgreSQL"],
     link: "",
-    label: "",
   },
   {
     number: "04",
     name: "QStack",
-    category: "AI · EDUCATION TECHNOLOGY",
+    type: "AI · EDTECH",
+    subtitle: "AI-assisted examination platform",
     description:
-      "An AI-assisted examination platform exploring question-paper blueprinting, semantic retrieval and constraint-based validation.",
-    role: "Product architecture and technical development",
-    tags: ["AI", "Education", "Product Architecture"],
+      "An examination platform exploring question-paper blueprinting, semantic retrieval and constraint-based validation.",
+    contribution:
+      "Product architecture · Technical development",
+    tags: ["AI", "Education", "Architecture"],
     link: "",
-    label: "",
   },
 ];
 
-const work = [
+const capabilities = [
   {
-    title: "Product Requirements",
+    number: "01",
+    title: "Product Management",
     description:
-      "PRDs, user stories, acceptance criteria and feature specifications.",
-    type: "PRODUCT",
+      "Understanding problems, translating requirements, defining features and structuring product workflows.",
+    items: ["Requirements", "User stories", "Prioritisation", "Roadmaps"],
   },
   {
-    title: "Roadmaps & Prioritisation",
+    number: "02",
+    title: "Project Management",
     description:
-      "Feature prioritisation, product direction and delivery roadmaps.",
-    type: "PRODUCT",
+      "Organising execution through structured planning, coordination, milestones and delivery tracking.",
+    items: ["Sprint planning", "Milestones", "Risk tracking", "Coordination"],
   },
   {
-    title: "Project Planning",
+    number: "03",
+    title: "Business Analysis",
     description:
-      "Sprint plans, milestones, dependencies and risk registers.",
-    type: "PROJECT",
+      "Connecting business needs with functional requirements, operational processes and technology solutions.",
+    items: ["Process mapping", "Gap analysis", "Documentation", "Workflows"],
   },
   {
-    title: "Analytics & Research",
+    number: "04",
+    title: "Technical Understanding",
     description:
-      "SQL analysis, product metrics, research and dashboards.",
-    type: "ANALYTICS",
+      "Working across software systems, APIs, databases and engineering teams to understand implementation.",
+    items: ["SQL", "REST APIs", "System workflows", "Software fundamentals"],
+  },
+];
+
+const library = [
+  {
+    number: "01",
+    title: "Product Documentation",
+    description: "PRDs, feature specifications, user stories and acceptance criteria.",
+    category: "PRODUCT",
+  },
+  {
+    number: "02",
+    title: "Planning & Prioritisation",
+    description: "Product roadmaps, prioritisation frameworks and feature planning.",
+    category: "PRODUCT",
+  },
+  {
+    number: "03",
+    title: "Project Delivery",
+    description: "Sprint plans, project timelines, risk registers and release plans.",
+    category: "PROJECT",
+  },
+  {
+    number: "04",
+    title: "Research & Analytics",
+    description: "User research, SQL analysis, product metrics and dashboards.",
+    category: "ANALYTICS",
   },
 ];
 
@@ -77,81 +112,90 @@ export default function Home() {
   return (
     <main>
       <nav className="nav">
-        <a className="brand" href="#">
+        <a href="#" className="brand">
           VISHAL<span>.</span>
         </a>
 
         <div className="nav-links">
-          <a href="#work">Work</a>
+          <a href="#projects">Work</a>
+          <a href="#capabilities">Expertise</a>
           <a href="#library">Library</a>
           <a href="#about">About</a>
-          <a href="#contact" className="nav-contact">
-            Contact ↗
-          </a>
         </div>
+
+        <a href="#contact" className="nav-cta">
+          LET'S CONNECT ↗
+        </a>
       </nav>
 
       <section className="hero">
-        <div className="eyebrow">
-          <span className="status-dot" />
-          PRODUCT & PROJECT MANAGEMENT PORTFOLIO
+        <div className="hero-inner">
+          <div className="hero-kicker">
+            <span className="status-dot" />
+            PRODUCT · PROJECTS · TECHNOLOGY
+          </div>
+
+          <h1>
+            Building products.
+            <br />
+            <span>Structuring possibilities.</span>
+          </h1>
+
+          <div className="hero-bottom">
+            <p>
+              I'm Vishal, an Electronics & Telecommunication Engineering
+              undergraduate interested in product management, business
+              analysis and technology-driven project execution.
+            </p>
+
+            <a href="#projects" className="hero-link">
+              EXPLORE SELECTED WORK <span>↘</span>
+            </a>
+          </div>
         </div>
 
-        <h1>
-          Turning ideas into
-          <br />
-          <span>products that work.</span>
-        </h1>
-
-        <div className="hero-bottom">
-          <p className="hero-description">
-            I'm Vishal — an Electronics & Telecommunication Engineering
-            undergraduate interested in building products, understanding
-            business problems and managing technology-driven execution.
-          </p>
-
-          <a href="#work" className="text-link">
-            EXPLORE MY WORK ↓
-          </a>
-        </div>
-
-        <div className="hero-meta">
-          <span>BASED IN BENGALURU, INDIA</span>
-          <span>PRODUCT THINKING · TECHNICAL EXECUTION</span>
+        <div className="hero-footer">
+          <span>BENGALURU, INDIA</span>
+          <span>PRODUCT THINKING × ENGINEERING CONTEXT</span>
+          <span>ISPEAK.IN</span>
         </div>
       </section>
 
-      <section className="section" id="work">
-        <div className="section-heading">
-          <div>
-            <span className="eyebrow">01 / SELECTED WORK</span>
-            <h2>Projects & products.</h2>
-          </div>
+      <section className="intro-strip">
+        <p>
+          I enjoy understanding problems, structuring solutions and
+          bringing people and technology together to build useful products.
+        </p>
+      </section>
 
-          <p>
-            Selected work across AI, SaaS and business platforms.
+      <section className="section projects-section" id="projects">
+        <div className="section-top">
+          <div>
+            <span className="section-label">01 / SELECTED WORK</span>
+            <h2>Projects & products<span>.</span></h2>
+          </div>
+          <p className="section-note">
+            A selection of products and platforms I've contributed to.
           </p>
         </div>
 
-        <div className="project-list">
+        <div className="projects-grid">
           {projects.map((project) => (
-            <article className="project" key={project.number}>
-              <span className="project-number">
-                {project.number}
-              </span>
+            <article className="project-card" key={project.number}>
+              <div className="project-card-top">
+                <span>{project.number} / {project.type}</span>
+                <span>↗</span>
+              </div>
 
-              <div className="project-content">
-                <span className="eyebrow">
-                  {project.category}
-                </span>
-
+              <div className="project-card-body">
                 <h3>{project.name}</h3>
-
+                <h4>{project.subtitle}</h4>
                 <p>{project.description}</p>
 
-                <p className="project-role">
-                  <strong>Focus:</strong> {project.role}
-                </p>
+                <div className="project-contribution">
+                  <span>CONTRIBUTION</span>
+                  <strong>{project.contribution}</strong>
+                </div>
 
                 <div className="tags">
                   {project.tags.map((tag) => (
@@ -159,106 +203,141 @@ export default function Home() {
                   ))}
                 </div>
 
-                {project.link && (
+                {project.link ? (
                   <a
                     href={project.link}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-link"
+                    className="project-link"
                   >
-                    {project.label} ↗
+                    VISIT PRODUCT <span>↗</span>
                   </a>
+                ) : (
+                  <span className="project-link muted-link">
+                    PROJECT OVERVIEW
+                  </span>
                 )}
               </div>
+            </article>
+          ))}
+        </div>
+      </section>
 
-              <span className="project-arrow">↗</span>
+      <section className="capabilities-section" id="capabilities">
+        <div className="section-top">
+          <div>
+            <span className="section-label">02 / WHAT I BRING</span>
+            <h2>Areas of focus<span>.</span></h2>
+          </div>
+          <p className="section-note">
+            Combining product thinking, structured execution and technical context.
+          </p>
+        </div>
+
+        <div className="capability-list">
+          {capabilities.map((item) => (
+            <article className="capability" key={item.number}>
+              <span className="capability-number">{item.number}</span>
+
+              <h3>{item.title}</h3>
+
+              <p>{item.description}</p>
+
+              <div className="capability-tags">
+                {item.items.map((skill) => (
+                  <span key={skill}>{skill}</span>
+                ))}
+              </div>
             </article>
           ))}
         </div>
       </section>
 
       <section className="section library-section" id="library">
-        <div className="section-heading">
+        <div className="section-top">
           <div>
-            <span className="eyebrow">02 / PROOF OF WORK</span>
-            <h2>How I work.</h2>
+            <span className="section-label">03 / PROOF OF WORK</span>
+            <h2>Work library<span>.</span></h2>
           </div>
-
-          <p>
-            Practical documents and artefacts behind product and
-            project execution.
+          <p className="section-note">
+            The documents, frameworks and analysis behind my work.
           </p>
         </div>
 
-        <div className="work-grid">
-          {work.map((item, index) => (
-            <article className="work-card" key={item.title}>
-              <span className="eyebrow">
-                {item.type} / 0{index + 1}
-              </span>
-
+        <div className="library-grid">
+          {library.map((item) => (
+            <article className="library-card" key={item.number}>
+              <span>{item.category} / {item.number}</span>
               <h3>{item.title}</h3>
-
               <p>{item.description}</p>
-
-              <span className="coming-soon">
-                DOCUMENTS BEING ADDED
-              </span>
+              <span className="library-status">SAMPLES TO BE PUBLISHED</span>
             </article>
           ))}
         </div>
       </section>
 
-      <section className="section about-section" id="about">
-        <span className="eyebrow">03 / ABOUT</span>
-
-        <div className="about-grid">
-          <h2>
-            Product thinking.
-            <br />
-            Engineering context.
-          </h2>
-
+      <section className="about-section" id="about">
+        <div className="about-layout">
           <div>
+            <span className="section-label">04 / A LITTLE ABOUT ME</span>
+            <h2>
+              Engineering
+              <br />
+              meets <span>product thinking.</span>
+            </h2>
+          </div>
+
+          <div className="about-content">
             <p>
-              I'm pursuing Electronics & Telecommunication Engineering
-              at BMS College of Engineering, Bengaluru. My interests sit
-              at the intersection of product management, business
-              analysis and technical project execution.
+              I'm pursuing Electronics & Telecommunication Engineering at
+              BMS College of Engineering, Bengaluru. My interests lie at
+              the intersection of product management, business analysis
+              and technical project management.
             </p>
 
             <p>
-              I enjoy translating requirements into structured
-              workflows, collaborating on technology products and
-              understanding how products solve real problems.
+              Through projects spanning AI communication, business
+              management and operational platforms, I've explored how
+              requirements become workflows, how technical systems
+              support business needs and how products can be improved
+              through user feedback.
             </p>
 
-            <div className="about-facts">
-              <span>EDUCATION</span>
-              <strong>
-                B.E. — BMS College of Engineering
-              </strong>
+            <div className="about-details">
+              <div>
+                <span>EDUCATION</span>
+                <strong>B.E. Electronics & Telecommunication</strong>
+                <small>BMS College of Engineering · 2022–2027</small>
+              </div>
 
-              <span>FOCUS AREAS</span>
-              <strong>
-                Product · Projects · Technology · Analytics
-              </strong>
+              <div>
+                <span>INTERESTS</span>
+                <strong>Product · Projects · Business · Technology</strong>
+              </div>
             </div>
+
+            <a
+              href="https://github.com/thatiswat"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-link"
+            >
+              EXPLORE GITHUB <span>↗</span>
+            </a>
           </div>
         </div>
       </section>
 
       <section className="contact-section" id="contact">
-        <span className="eyebrow">04 / GET IN TOUCH</span>
-
+        <span className="section-label">05 / CONTACT</span>
         <h2>
-          Have a problem
+          Let's build
           <br />
-          worth solving?
+          <span>something meaningful.</span>
         </h2>
 
         <p>
-          Open to product management and technical project
+          Interested in product management and technical project
           management opportunities.
         </p>
 
@@ -266,10 +345,10 @@ export default function Home() {
           className="contact-button"
           href="mailto:vishalsrao2004@gmail.com"
         >
-          LET'S CONNECT ↗
+          GET IN TOUCH ↗
         </a>
 
-        <div className="social-links">
+        <div className="contact-socials">
           <a
             href="https://www.linkedin.com/in/vishal-thatiswat"
             target="_blank"
@@ -277,7 +356,6 @@ export default function Home() {
           >
             LINKEDIN ↗
           </a>
-
           <a
             href="https://github.com/thatiswat"
             target="_blank"
@@ -285,20 +363,15 @@ export default function Home() {
           >
             GITHUB ↗
           </a>
-
-          <a href="mailto:vishalsrao2004@gmail.com">
-            EMAIL ↗
-          </a>
+          <a href="mailto:vishalsrao2004@gmail.com">EMAIL ↗</a>
         </div>
       </section>
 
-      <footer>
-        <a className="brand" href="#">
+      <footer className="footer">
+        <a href="#" className="brand">
           VISHAL<span>.</span>
         </a>
-
-        <span>© 2026 VISHAL S · ISPEAK.IN</span>
-
+        <span>© VISHAL S · ISPEAK.IN</span>
         <a href="#">BACK TO TOP ↑</a>
       </footer>
     </main>
