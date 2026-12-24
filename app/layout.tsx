@@ -7,6 +7,13 @@ export const metadata: Metadata = {
   description:
     "Portfolio of Vishal S — Product Management, Technical Project Management, business analysis and technology projects.",
   metadataBase: new URL("https://ispeak.in"),
+  icons: {
+    icon: [
+      { url: "/icon.png", type: "image/png" },
+    ],
+    shortcut: "/icon.png",
+    apple: "/icon.png",
+  },
 };
 
 export default function RootLayout({
